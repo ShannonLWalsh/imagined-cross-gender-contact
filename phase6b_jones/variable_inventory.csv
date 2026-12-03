@@ -1,0 +1,48 @@
+short,type,label,missing,missing_type,name
+SERIAL,30,Serial. Serial Number.,(),0,serial
+Q1,0,Q1. Language of interview,(),0,q1
+Q2,0,Country,(),0,q2
+Q3_GENDE,0,Gender of Respondent,(),0,q3_genderofrespondent
+Q4,0,Q4. What is your age?,(),0,q4
+Q6,0,Q6. Are you employed?,(),0,q6
+Q8,0,Q8. ETHNIC CLASSIFICATION,(),0,q8
+Q35B,0,"Q35B. On the Internet, it is safe to say whatever one thinks about politics/news and current affairs - Please tell me how much you agree or disagree with each of these statements.",(),0,q35b
+Q35D,0,Q35D. I am worried about governments checking what I do online/I am concerned other people are violating my privacy online (WIP) - Please tell me how much you agree or disagree with each of these statements.,(),0,q35d
+Q35F,0,"Q35F. In general, I feel comfortable saying what I think about politics/news and current affairs - Please tell me how much you agree or disagree with each of these statements.",(),0,q35f
+Q35G,0,Q35G. I am worried about companies checking what I do online - Please tell me how much you agree or disagree with each of these statements.,(),0,q35g
+Q37C,0,"Q37C. In this country, laws governing journalism increase the accuracy of news coverage - To what extent do you agree or disagree with the following statements:",(),0,q37c
+Q39A,0,Q39A. Political and current affairs/News and current affairs - How frequently do you get news or news headlines about each of the following topics?,(),0,q39a
+Q47A,0,"Q47A. Statements that criticize the government's policies - For each of the following, do you think people should be able to say the following types of things publicly OR the government should be able to prevent people from saying these things in some cir",(),0,q47a
+Q48,0,"Q48. Compared to most nationals in this country, how would you describe yourself?","(7.0, 9.0)",2,q48
+Q49,0,Q49. How often do you attend religious services?,(),0,q49
+Q50,0,Q50. What is the highest level of schooling that you have completed?,"(16.0, 98.0, 99.0)",3,q50
+Q51UAE,0,Q51UAE. UAE - What is your total MONTHLY family/household income?,(),0,q51uae
+Q51LEBAN,0,Q51LEBANON. LEBANON - What is your total MONTHLY family/household income?,(),0,q51lebanon
+Q51TUNIS,0,Q51TUNISIA. TUNISIA - What is your total MONTHLY family/household income?,(),0,q51tunisia
+Q51KSA,0,Q51KSA. KSA - What is your total MONTHLY family/household income?,(),0,q51ksa
+Q51QATAR,0,Q51QATAR. QATAR - What is your total MONTHLY family/household income?,(),0,q51qatar
+Q51EGYPT,0,Q51EGYPT. EGYPT - What is your total MONTHLY family/household income?,(),0,q51egypt
+Q52,0,Q52. Are you:,(),0,q52
+Q54UAE,0,Q54UAE. UAE - In what region do you reside?,(),0,q54uae
+Q54LEBAN,0,Q54LEBANON. LEBANON - In what region do you reside?,(),0,q54lebanon
+Q54TUNIS,0,Q54TUNISIA. TUNISIA - In what region do you reside?,(),0,q54tunisia
+Q54KSA1,0,Q54KSA1. KSA - Province - In what region do you reside?,(),0,q54ksa1
+Q54KSA2,0,Q54KSA2. KSA - City: - In what region do you reside?,(),0,q54ksa2
+Q54QATAR,0,Q54QATAR. QATAR - In what municipality do you reside?,(),0,q54qatar
+Q54EGYPT,0,Q54EGYPT_REGION. EGYPT - In what region do you reside?,(),0,q54egypt_region
+V32_A,0,Q54EGYPT_GOV. EGYPT - In what governorate do you reside?,(),0,q54egypt_gov
+Q55,0,Q55. Gender of Interviewer,(),0,q55
+Q51JORD,0,Q51. What is your total MONTHLY family/household income? - JORDAN,(),0,q51jord
+Q54JORD,0,Q54. In what region do you reside? - Jordan,(),0,q54jord
+Q54JORD1,0,Q54. In what governorate do you reside? - Jordan,(),0,q54jord1
+Q54MOUNT,0,,(),0,q54mount
+Q54SOUTH,0,,(),0,q54south
+Q54NABAT,0,,(),0,q54nabatieh
+Q54BEKAA,0,,(),0,q54bekaa
+Q54NORTH,0,,(),0,q54north
+WEIGHT,0,WEIGHT.,(),0,weight
+DATE,23,Date. Date of interview.,(),0,date
+INTNO,0,IntNo. Interviewer Number.,(),0,intno
+Q51JOR,0,q51jor. What is your total MONTHLY household income?,(),0,q51jor
+Q54JOR,0,q55jor. In what region do you reside?,(),0,q54jor
+YEAR,0,Year (Wave),(),0,year

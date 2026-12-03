@@ -1,0 +1,4 @@
+da8e9b146c587c6a23ceda081fa32a9f54507bd51676967ab0f66ea560be1de4  Jones 22-0323.R1 SPSS Dataset.sav
+3f1f74999e11a29aeae338219f9a91b141636e7401a97d0b21a24492cd9b03a0  Jones 22-0323.R1 SPSS Syntax.sps
+151b133d98bc53619e7ddd40d94d9fa3657d9fcfc95a634d82aa1014050f8d27  Social-Desirability-and-Political-Sensitivity-Interviewer-Gender-Effects-on-Men-in-Five-Arab.pdf
+fbc4798bea3b5660d7a6ee72da755b09a3f549060b737da7a7f1a9826ed03719  nfaf016_supplementary_data.pdf

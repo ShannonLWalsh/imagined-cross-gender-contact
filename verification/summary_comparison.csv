@@ -1,0 +1,8 @@
+phase,filename,status
+phase6c_jones,ess_male_coefficients.csv,identical
+phase6c_jones,ess_summary_audit.csv,identical
+phase6c_jones,hao_table3_reconstruction.csv,identical
+phase6c_jones,iredale_conditional_interaction.csv,identical
+phase6c_jones,reported_statistic_audit.csv,identical
+phase6c_jones,round_change_independent_reconstruction.csv,identical
+phase7_jones,numerical_anchors.csv,identical

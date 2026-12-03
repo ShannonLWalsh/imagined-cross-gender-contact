@@ -1,0 +1,14 @@
+146 distributed files passed SHA-256 verification.
+Running phase1_jones/audit.py
+Running phase2_jones/phase2.py
+Running phase2_jones/diagnostic_extension.py
+Running phase3_jones/phase3.py
+Running phase4_jones/phase4.py
+Running phase5_jones/phase5.py
+Running phase6b_jones/analysis.py
+Running phase6_jones/check_reported_statistics.py
+Running phase6c_jones/check_statistics.py
+Running phase7_jones/verify_anchors.py
+Running phase8_jones/audit.py
+Running phase8_jones/revise.py
+95/95 selected CSVs byte-identical; inspect comparison.csv for discrepancies.

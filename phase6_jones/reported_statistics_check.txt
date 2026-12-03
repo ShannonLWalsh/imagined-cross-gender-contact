@@ -1,0 +1,10 @@
+Contrast	Statistic	DF	Printed p	Recomputed p
+Exp1 audience main effect	F=4.54	2,122	.04	0.01253797
+Exp1 sex by audience	F=2.43	2,124	<.10	0.09221904
+Exp1 male audience subgroup	F=5.57	2,60	.01	0.00604118
+Exp2 audience by round	F=2.21	8,110	<.10	0.03189101
+Exp2 no audience R1 vs R5, one sided	t=1.91	38	<.03	0.03185128
+Exp2 female audience R1 vs R5, one sided	t=1.84	38	<.02	0.03679451
+Exp2 volunteering omnibus	F=6.07	2,57	<.001	0.00407517
+Exp2 volunteering female vs male	F=9.64	1,38	<.001	0.00358850
+Exp2 volunteering female vs absent	F=3.69	1,38	<.05	0.06226568

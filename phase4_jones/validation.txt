@@ -1,0 +1,3 @@
+Clean rerun: category_probabilities.csv, diagnostics.csv, threshold_summary.csv, uniform_shift.csv byte-identical (cmp).
+Category probability weighted differences exactly reconcile with sum of six cumulative threshold differences (assertion passed).
+All 7 documented reverse-scoring transformations verified.
