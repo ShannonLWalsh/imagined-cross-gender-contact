@@ -1,0 +1,8 @@
+adjustments.csv: BYTE-IDENTICAL
+omnibus.csv: BYTE-IDENTICAL
+prior_scales.csv: BYTE-IDENTICAL
+replication_conjunction.csv: BYTE-IDENTICAL
+sampling_covariance.csv: BYTE-IDENTICAL
+selection_robustness.csv: BYTE-IDENTICAL
+shrinkage.csv: BYTE-IDENTICAL
+tests.csv: BYTE-IDENTICAL

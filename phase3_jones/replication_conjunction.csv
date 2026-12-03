@@ -1,0 +1,10 @@
+family,label,kuwait_p,saudi_p,conjunction_p
+published,egalitarianism,0.00444,0.35052,0.35052
+published,law,0.02594,0.30086,0.30086
+published,openness,0.00684,0.01022,0.01022
+published,rule,0.02372,0.7915,0.7915
+selection_documented,govben_r;bribe_r;speed_r;exagres_r;hirefamily_r,0.0141,0.80406,0.80406
+selection_documented,o_twosides;o_r_onecorrect,0.0065,0.01346,0.01346
+selection_documented,w_equalpay;w_improve,0.00546,0.35052,0.35052
+selection_expanded,govben_r;bribe_r;speed_r;exagres_r;hirefamily_r,0.01334,0.80406,0.80406
+selection_expanded,o_twosides;o_r_onecorrect,0.01218,0.01346,0.01346

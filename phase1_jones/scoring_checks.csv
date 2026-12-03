@@ -1,0 +1,17 @@
+variable,recipe,mismatches,n_expected
+o_r_onecorrect,o_onecorrect,0,373
+govben_r,govben,0,367
+bribe_r,bribe,0,369
+speed_r,speed,0,366
+exagres_r,exagres,0,366
+hirefamily_r,hirefamily,0,369
+q7b_r,q7b,0,188
+openmind_bd,o_twosides + o_r_onecorrect,0,378
+women_ie,w_improve + w_equalpay,0,372
+just_abceg_r,govben_r + bribe_r + speed_r + exagres_r + hirefamily_r,0,372
+just_bc_r,bribe_r + speed_r,0,372
+tolerance_q7,q7a + q7b_r + q7c + q7d,0,188
+warm_truthful,warm + truthful,0,154
+decisive_powerful,decisive + powerful,0,154
+treat_relig,derived,0,367
+filter_$,derived,0,389

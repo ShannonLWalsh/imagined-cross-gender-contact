@@ -1,0 +1,8 @@
+raw,reverse,paired_n,max_abs_error
+govben,govben_r,367,0.0
+bribe,bribe_r,369,0.0
+speed,speed_r,366,0.0
+exagres,exagres_r,366,0.0
+hirefamily,hirefamily_r,369,0.0
+o_onecorrect,o_r_onecorrect,373,0.0
+q7b,q7b_r,188,0.0

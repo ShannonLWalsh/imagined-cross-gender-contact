@@ -1,0 +1,20 @@
+# Jones (2024), Phase 3: joint directional inference, multiplicity, shrinkage
+
+Run with Python 3 and numpy, pandas, scipy, statsmodels:
+
+```
+OPENBLAS_NUM_THREADS=1 python phase3.py /path/to/JonesCW_Kuwait_SaudiArabia.sav ./results
+```
+
+Optional third argument is number of permutations (default 49,999). Memory demand can exceed 2 GB at full settings; no parallel BLAS needed. The numeric compressed SAV decoder is copied from the Phase 2 audit. Source SHA256: cad4478f40643a7a3b261418a78a2cc8598c278f63ab409615babdb951a091f2. No participant-level data redistributed. All output tables are deterministic with fixed random seed 20261203; validation.txt records clean rerun.
+
+## Output dictionary
+- tests.csv: 470 contrasts; test_id links to adjustments. `difference` is female-minus-male; pooling uses fixed site weights proportional to observed outcome availability (not the published unstratified estimator); `se` uses Welch variance. `d_blind_sd` uses site-weighted observed total-score SD (ignoring arm labels), not Cohen's pooled within-arm d. CI uses normal approximation. `p_direction`, `p_two` are Monte Carlo randomization p-values. TOST columns use unadjusted normal approximation and margins in observed SD units.
+- adjustments.csv: Holm, BH and synchronized single-step and stepdown maxT tests within explicitly named families; some contrasts repeat across different families. Holm is the conservative default; maxT provides global-null calibration, and strong control under suitable joint subset-null randomization/exchangeability. `side=direction` tests positive direction; two means absolute test statistic.
+- omnibus.csv: sum of signed studentized domain differences; sum of squared statistics; maximum absolute statistic. Dependence preserved in reference distribution; each p is within specified battery, not corrected across omnibus alternatives.
+- selection_robustness.csv: domain/site subset universes; p for most favorable observed subset against null maximum, p for published subset against same maximum, largest unadjusted directional p across subsets (diagnostic conjunction, not independent evidence).
+- replication_conjunction.csv: maximum of site directional p-values for a fixed published score. No adjustment across tested domains in this table.
+- shrinkage.csv: raw standardized domain estimates and model-based posterior summaries. Gaussian sampling approximation with block covariance from group-specific covariances. For each of 3 battery/sample definitions use 3 prior scale choices; prior mean zero, shared mean normal, site/domain/cell random effects with half-normal scale priors; integrate 16^3 equal-probability grid nodes, approximate posterior mixture quantiles. Summary estimand averages standardized domain effects equally across sites, not standardized composite score. `prob_abs_lt_02` is posterior probability of |effect| < .2 SD, not equivalence test. `prior_scales.csv` gives posterior mean heterogeneity SDs; `sampling_covariance.csv` gives estimated sampling covariance. No prediction for other sites.
+
+## Limitations
+All analyses retrospective; prior phases exposed outcomes. Randomization inference assumes individual complete randomization conditional on retained site arm totals and no treatment-related selection/response missingness under the sharp null; assignment mechanism and exclusions cannot be independently verified. Not exact finite-sample tests of weak average-effect nulls under heterogeneous effects. Studentization helps approximate inference for weak nulls, but does not cure design uncertainty. Nominal p-values are not prospective confirmatory. Only archived items available; candidate item identities and scoring remain conditional; no correction for unknown original outcome universe. MaxT is not automatically strong FWER control without valid subset-null exchangeability. Correlated specifications are not independent replications. Bayesian shrinkage is model-dependent, only 2 sites/3 domains, no classroom clustering information, plug-in covariance and observed scale, no adjustment for unknowable historical outcome selection. No behavioral, long-term or mechanism identification.

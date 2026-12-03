@@ -1,0 +1,120 @@
+path,data_rows,columns,role
+phase1_jones/contrasts.csv,61,11,Historical output; see phase README and supplement
+phase1_jones/fixed_sample_sensitivity.csv,12,13,Historical output; see phase README and supplement
+phase1_jones/id_audit.csv,2,7,Historical output; see phase README and supplement
+phase1_jones/questionnaire_crosswalk.csv,27,8,Historical output; see phase README and supplement
+phase1_jones/scoring_checks.csv,16,4,Historical output; see phase README and supplement
+phase1_jones/spss_output_crosscheck.csv,182,7,Historical output; see phase README and supplement
+phase1_jones/stimulus_image_audit.csv,13,5,Historical output; see phase README and supplement
+phase1_jones/variable_inventory.csv,43,17,Historical output; see phase README and supplement
+phase2_jones/candidate_polarity.csv,12,14,Historical output; see phase README and supplement
+phase2_jones/component_loadings.csv,200,8,Historical output; see phase README and supplement
+phase2_jones/content_contrasts.csv,20,14,Historical output; see phase README and supplement
+phase2_jones/equal_size_ranks.csv,6,12,Historical output; see phase README and supplement
+phase2_jones/equal_size_specifications.csv,27,20,Historical output; see phase README and supplement
+phase2_jones/full_index_missingness.csv,48,16,Historical output; see phase README and supplement
+phase2_jones/item_correlations.csv,129,9,Historical output; see phase README and supplement
+phase2_jones/item_distributions.csv,111,18,Historical output; see phase README and supplement
+phase2_jones/item_rest.csv,79,8,Historical output; see phase README and supplement
+phase2_jones/joint_sensitivity.csv,84,17,Historical output; see phase README and supplement
+phase2_jones/joint_site_interactions.csv,8,10,Historical output; see phase README and supplement
+phase2_jones/multiverse_fixed.csv,278,20,Historical output; see phase README and supplement
+phase2_jones/multiverse_summary.csv,16,16,Historical output; see phase README and supplement
+phase2_jones/multiverse_varying.csv,556,20,Historical output; see phase README and supplement
+phase2_jones/paired_reliability_changes.csv,12,9,Historical output; see phase README and supplement
+phase2_jones/parallel_analysis.csv,200,10,Historical output; see phase README and supplement
+phase2_jones/polychoric_pairs.csv,248,11,Historical output; see phase README and supplement
+phase2_jones/polychoric_summary.csv,15,12,Historical output; see phase README and supplement
+phase2_jones/reliability.csv,71,13,Historical output; see phase README and supplement
+phase2_jones/selection_contrasts.csv,6,13,Historical output; see phase README and supplement
+phase2_jones/singletons_fixed.csv,58,19,Historical output; see phase README and supplement
+phase3_jones/adjustments.csv,1581,29,Historical output; see phase README and supplement
+phase3_jones/omnibus.csv,20,10,Historical output; see phase README and supplement
+phase3_jones/prior_scales.csv,9,6,Historical output; see phase README and supplement
+phase3_jones/replication_conjunction.csv,9,5,Historical output; see phase README and supplement
+phase3_jones/sampling_covariance.csv,108,4,Historical output; see phase README and supplement
+phase3_jones/selection_robustness.csv,16,8,Historical output; see phase README and supplement
+phase3_jones/shrinkage.csv,90,10,Historical output; see phase README and supplement
+phase3_jones/tests.csv,470,22,Historical output; see phase README and supplement
+phase4_jones/category_probabilities.csv,280,8,Historical output; see phase README and supplement
+phase4_jones/diagnostics.csv,854,16,Historical output; see phase README and supplement
+phase4_jones/threshold_summary.csv,40,12,Historical output; see phase README and supplement
+phase4_jones/uniform_shift.csv,4,5,Historical output; see phase README and supplement
+phase5_jones/appendix_E.csv,52,11,Historical output; see phase README and supplement
+phase5_jones/balanced_recoding_stress.csv,11,4,Historical output; see phase README and supplement
+phase5_jones/demographic_moderators.csv,39,19,Historical output; see phase README and supplement
+phase5_jones/itemwise_bounds.csv,24,8,Historical output; see phase README and supplement
+phase5_jones/joint_demographic_family.csv,18,16,Historical output; see phase README and supplement
+phase5_jones/joint_missing_religiosity.csv,9,14,Historical output; see phase README and supplement
+phase5_jones/joint_moderation.csv,2,9,Historical output; see phase README and supplement
+phase5_jones/joint_subgroups.csv,18,9,Historical output; see phase README and supplement
+phase5_jones/missing_bounds.csv,33,13,Historical output; see phase README and supplement
+phase5_jones/original_religiosity.csv,13,15,Historical output; see phase README and supplement
+phase5_jones/posttreatment_balance.csv,34,13,Historical output; see phase README and supplement
+phase5_jones/religiosity_distribution.csv,3,12,Historical output; see phase README and supplement
+phase5_jones/religiosity_missing_stress.csv,18,15,Historical output; see phase README and supplement
+phase5_jones/religiosity_multiverse.csv,126,16,Historical output; see phase README and supplement
+phase5_jones/sampling_covariance.csv,72,4,Historical output; see phase README and supplement
+phase5_jones/shrinkage.csv,54,9,Historical output; see phase README and supplement
+phase5_jones/site_moderation.csv,3,8,Historical output; see phase README and supplement
+phase5_jones/spss_regression_crosscheck.csv,56,12,Historical output; see phase README and supplement
+phase5_jones/stereotype_correlations.csv,4,5,Historical output; see phase README and supplement
+phase5_jones/stereotype_midpoints.csv,8,10,Historical output; see phase README and supplement
+phase5_jones/stereotype_moderation.csv,42,17,Historical output; see phase README and supplement
+phase5_jones/subgroups.csv,57,10,Historical output; see phase README and supplement
+phase6b_jones/assignment_models.csv,2,9,Historical output; see phase README and supplement
+phase6b_jones/balance.csv,30,6,Historical output; see phase README and supplement
+phase6b_jones/common_sample_content_contrast.csv,36,8,Historical output; see phase README and supplement
+phase6b_jones/country_sensitivity.csv,777,13,Historical output; see phase README and supplement
+phase6b_jones/geographic_support.csv,39,6,Historical output; see phase README and supplement
+phase6b_jones/heterogeneity.csv,56,7,Historical output; see phase README and supplement
+phase6b_jones/identifier_audit.csv,6,8,Historical output; see phase README and supplement
+phase6b_jones/joint_signed.csv,18,7,Historical output; see phase README and supplement
+phase6b_jones/model_sensitivity.csv,847,13,Historical output; see phase README and supplement
+phase6b_jones/overlap_balance.csv,10,4,Historical output; see phase README and supplement
+phase6b_jones/overlap_weight_models.csv,112,12,Historical output; see phase README and supplement
+phase6b_jones/propensity_support.csv,10,8,Historical output; see phase README and supplement
+phase6b_jones/religiosity_encodings.csv,140,12,Historical output; see phase README and supplement
+phase6b_jones/religiosity_missing_bounds.csv,4,17,Historical output; see phase README and supplement
+phase6b_jones/table2_replication.csv,9,8,Historical output; see phase README and supplement
+phase6b_jones/tables5_6_reconciliation.csv,15,10,Historical output; see phase README and supplement
+phase6b_jones/variable_inventory.csv,47,6,Historical output; see phase README and supplement
+phase6c_jones/ess_male_coefficients.csv,11,7,Historical output; see phase README and supplement
+phase6c_jones/ess_summary_audit.csv,11,9,Historical output; see phase README and supplement
+phase6c_jones/hao_table3_reconstruction.csv,6,12,Historical output; see phase README and supplement
+phase6c_jones/iredale_conditional_interaction.csv,2,5,Historical output; see phase README and supplement
+phase6c_jones/reported_statistic_audit.csv,25,9,Historical output; see phase README and supplement
+phase6c_jones/round_change_independent_reconstruction.csv,3,5,Historical output; see phase README and supplement
+phase7_jones/archive_integrity.csv,8,6,Historical output; see phase README and supplement
+phase7_jones/claim_matrix.csv,20,7,Historical output; see phase README and supplement
+phase7_jones/numerical_anchors.csv,1145,5,Historical output; see phase README and supplement
+phase8_jones/bounds_refit.csv,24,6,Historical output; see phase README and supplement
+phase8_jones/formula_checks.csv,205,5,Historical output; see phase README and supplement
+phase8_jones/joint_family_40.csv,40,24,Historical output; see phase README and supplement
+phase8_jones/moderator_family_57.csv,57,22,Historical output; see phase README and supplement
+phase8_jones/moderator_refit.csv,2,8,Historical output; see phase README and supplement
+phase8_jones/polarity_stress.csv,12,10,Historical output; see phase README and supplement
+phase8_jones/table2_refit.csv,9,10,Historical output; see phase README and supplement
+reporting/arm_level_descriptives.csv,9,13,Published arm-level descriptive reporting; regenerate from original SAV
+verification/private_output_sha256.csv,1,4,Hash-only verification for withheld per-hypothetical-record output
+revision/candidate_correlations.csv,7,4,Targeted post-feedback diagnostics or verification
+revision/documented_site_interaction.csv,1,6,Targeted post-feedback diagnostics or verification
+revision/domain_sd.csv,9,3,Targeted post-feedback diagnostics or verification
+revision/ess_male_interaction_models.csv,10,8,Targeted post-feedback diagnostics or verification
+revision/item_ceiling.csv,33,6,Targeted post-feedback diagnostics or verification
+revision/kuwait_headroom.csv,8,8,Targeted post-feedback diagnostics or verification
+revision/kuwait_item_decomposition.csv,10,8,Targeted post-feedback diagnostics or verification
+revision/site_moderation_contrast.csv,3,8,Targeted post-feedback diagnostics or verification
+revision/specification_curve.csv,30,9,Targeted post-feedback diagnostics or verification
+revision/standardized_composites.csv,18,9,Targeted post-feedback diagnostics or verification
+revision/type_m_design.csv,5,7,Targeted post-feedback diagnostics or verification
+revision/within_site_moderation.csv,6,16,Targeted post-feedback diagnostics or verification
+verification/revision_comparison.csv,12,4,Targeted post-feedback diagnostics or verification
+final_reporting/composite_effect_sizes.csv,2,8,Final reporting and provenance diagnostics or verification
+final_reporting/composite_type_m.csv,3,5,Final reporting and provenance diagnostics or verification
+final_reporting/inclusion.csv,2,9,Final reporting and provenance diagnostics or verification
+final_reporting/item_directions.csv,36,6,Final reporting and provenance diagnostics or verification
+final_reporting/reverse_scoring.csv,7,4,Final reporting and provenance diagnostics or verification
+final_reporting/sample_flow.csv,23,5,Final reporting and provenance diagnostics or verification
+final_reporting/variable_order.csv,43,2,Final reporting and provenance diagnostics or verification
+verification/final_reporting_comparison.csv,7,4,Final reporting and provenance diagnostics or verification

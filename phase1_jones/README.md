@@ -1,0 +1,7 @@
+# Jones (2024): Phase 1 provenance and outcome-selection audit
+
+Run `python audit.py /path/to/original_uploads /path/to/output` with Python, numpy, pandas, scipy, statsmodels and python-docx installed. The SAV reader is intentionally restricted to the numeric little-endian compressed layout of the supplied dataset; it is not a general SPSS parser. No raw participant-level data are included in this archive.
+
+Outputs: source_manifest.csv (local byte hashes, not independently verified against Dataverse); variable_inventory.csv (all 43 columns); questionnaire_crosswalk.csv (documented items and unmapped fields; includes task prompts described in paper/appendix); scoring_checks.csv (16 reconstructed transformations); spss_output_crosscheck.csv (182 displayed primary test and group statistics); contrasts.csv (raw-item contrasts use the raw item's orientation, not uniformly favorable direction); fixed_sample_sensitivity.csv (conditional inclusion of unmapped variables, same sample); id_audit.csv; stimulus_image_audit.csv (embedded media and drawing-level duotone); audit_log.txt.
+
+Site 1 = Kuwait, 2 = Saudi Arabia, 0 = pooled. Treatment 1 = female character, 2 = male character. The exact wording and coding of litter_r and o_r_wrong are unknown. Expanded indices are sensitivity analyses only. File metadata do not establish original collection or item-selection dates. The source manifest includes the critic's supplied markdown if present. No claim is made that the archived file list is exhaustive or that the original surveys were retrieved.

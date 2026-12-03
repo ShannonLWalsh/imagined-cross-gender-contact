@@ -1,0 +1,28 @@
+domain,stored_variable,scored_variable,status,scale,site,reason,wording
+Openness,o_onecorrect,o_r_onecorrect,documented; Appendix B,1-7,both,published index,There is usuallly only one correct opionion about an issue.
+Openness,o_twosides,o_twosides,documented; Appendix B,1-7,both,published index,"I believe there are two sides to every question, and try to look at both."
+Rule-following,govben,govben_r,documented; Appendix B,1-7,both,published index,Taking government benefits that you do not need
+Rule-following,bribe,bribe_r,documented; Appendix B,1-7,both,published index,Accepting a bribe
+Rule-following,speed,speed_r,documented; Appendix B,1-7,both,published index,Driving over the speed limit
+Rule-following,exagres,exagres_r,documented; Appendix B,1-7,both,published index,Exaggerating on your resume
+Rule-following,hirefamily,hirefamily_r,documented; Appendix B,1-7,both,published index,Hiring a family member for a position in business when another applicant is more qualified
+Egalitarianism,w_improve,w_improve,documented; Appendix B,1-7,both,published index,"In general, social and economic problems would improve if there were more women in government."
+Egalitarianism,w_equalpay,w_equalpay,documented; Appendix B,1-7,both,published index,"Men and women should have equal job opportunities, wages, and salaries."
+Tolerance,q7a,q7a,documented; Appendix B,1-7,Saudi only,published index,I enjoy living in a diverse community with people with different religious backgrounds.
+Tolerance,q7b,q7b_r,documented; Appendix B,1-7,Saudi only,published index,I prefer speind gtime with people of my own nationality.
+Tolerance,q7c,q7c,documented; Appendix B,1-7,Saudi only,published index,I like to hear different peoples views on political issues even when I do not agree
+Tolerance,q7d,q7d,documented; Appendix B,1-7,Saudi only,published index,I enjoy spending time with people from different ethnic backgrounds.
+Openness (candidate),o_r_wrong,o_r_wrong,unmapped; exact wording and coding not confirmed,observed 1-7,both,not included in published indices; reason unknown,unknown
+Rule-following (candidate),litter_r,litter_r,unmapped; exact wording and coding not confirmed,observed 1-7,both,not included in published indices; reason unknown,unknown
+Stereotypes,warm,warm,documented; Appendix G5,1-10,Saudi only,mechanism description; not primary outcome,warm
+Stereotypes,decisive,decisive,documented; Appendix G5,1-10,Saudi only,mechanism description; not primary outcome,decisive
+Stereotypes,truthful,truthful,documented; Appendix G5,1-10,Saudi only,mechanism description; not primary outcome,truthful
+Stereotypes,powerful,powerful,documented; Appendix G5,1-10,Saudi only,mechanism description; not primary outcome,powerful
+Demographics,age,age,documented; Appendix G5,see Appendix G5,both except gender stored only Kuwait,demographics,age
+Demographics,relig,relig,documented; Appendix G5,see Appendix G5,both except gender stored only Kuwait,demographics,relig
+Demographics,income,income,documented; Appendix G5,see Appendix G5,both except gender stored only Kuwait,demographics,income
+Demographics,gender,gender,documented; Appendix G5,see Appendix G5,both except gender stored only Kuwait,demographics,gender
+Demographics,,,documented question; not archived,open response,not known,citizenship unavailable,country of citizenship
+Kuwait scenario task,,,described in paper or Appendix G4; not identifiable in archive,not documented,Kuwait,"scenario response, not primary outcome",Initial suspect choice
+Kuwait scenario task,,,described in paper or Appendix G4; not identifiable in archive,not documented,Kuwait,"scenario response, not primary outcome",Reason for suspect choice and reasoning questions
+Kuwait scenario task,,,described in paper or Appendix G4; not identifiable in archive,not documented,Kuwait,"scenario response, not primary outcome",Expected agreement with named colleague

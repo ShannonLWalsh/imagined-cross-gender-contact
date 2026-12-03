@@ -1,0 +1,17 @@
+family,site,domain,nspec,all_positive_p_IUT,best_label,best_p_search,published_p_search
+selection_documented,Kuwait,egalitarianism,1,0.00546,w_equalpay;w_improve,0.00546,0.00546
+selection_documented,Kuwait,openness,1,0.0065,o_twosides;o_r_onecorrect,0.0065,0.0065
+selection_documented,Kuwait,rule,26,0.19186,speed_r;exagres_r,0.04072,0.08298
+selection_documented,Pooled,egalitarianism,1,0.01622,w_equalpay;w_improve,0.01622,0.01622
+selection_documented,Pooled,openness,1,0.00036,o_twosides;o_r_onecorrect,0.00036,0.00036
+selection_documented,Pooled,rule,26,0.53012,bribe_r;speed_r,0.1634,0.46926
+selection_documented,Saudi,egalitarianism,1,0.35052,w_equalpay;w_improve,0.35052,0.35052
+selection_documented,Saudi,openness,1,0.01346,o_twosides;o_r_onecorrect,0.01346,0.01346
+selection_documented,Saudi,rule,26,0.95476,bribe_r;speed_r,0.72612,0.98854
+selection_documented,Saudi,tolerance,11,0.17456,q7a;q7c;q7d,0.04926,0.0844
+selection_expanded,Kuwait,openness,4,0.24518,o_twosides;o_r_onecorrect,0.02994,0.02994
+selection_expanded,Kuwait,rule,57,0.53696,speed_r;exagres_r,0.04132,0.09234
+selection_expanded,Pooled,openness,4,0.20368,o_twosides;o_r_onecorrect,0.00216,0.00216
+selection_expanded,Pooled,rule,57,0.55924,bribe_r;speed_r,0.18516,0.50856
+selection_expanded,Saudi,openness,4,0.35922,o_twosides;o_r_onecorrect,0.03568,0.03568
+selection_expanded,Saudi,rule,57,0.95476,bribe_r;litter_r,0.59506,0.99312

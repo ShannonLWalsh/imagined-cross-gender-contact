@@ -1,0 +1,3 @@
+weasyprint==68.0
+beautifulsoup4>=4.12
+# Pandoc is an external executable; Linux fonts: Liberation Serif, Liberation Sans, DejaVu Serif.
