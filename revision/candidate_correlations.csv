@@ -1,0 +1,8 @@
+candidate,comparison,n,r
+o_r_wrong,o_twosides,373,0.0454617653484244
+o_r_wrong,o_r_onecorrect,371,0.2228731594265157
+litter_r,govben_r,363,0.13661340517446044
+litter_r,bribe_r,366,0.44398060784533794
+litter_r,speed_r,362,0.25937913767572235
+litter_r,exagres_r,363,0.22617266042933906
+litter_r,hirefamily_r,366,0.3741086356392639
