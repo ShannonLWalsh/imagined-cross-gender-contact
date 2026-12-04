@@ -4,6 +4,8 @@ Publication and reproduction package, revised 2026-12-04 following the official 
 
 ## Start here
 
+- [Complete publication PDF (article and statistical supplement)](Jones_integrated_publication.pdf): integrated edition prepared following the version 1.1 AI review for platforms accepting one PDF. The article has two brief methodological clarifications and the supplement is unchanged. The integrated file preserves both documents, with bookmarks, page labels and direct internal supplement links. See [integration validation](integrated_publication_validation.md).
+
 - [Article PDF](Jones_final_manuscript.pdf) and [statistical supplement PDF](Jones_final_statistical_supplement.pdf): typeset preprint and supporting analyses.
 
 - [`review_revision/response_to_review.md`](review_revision/response_to_review.md): point-by-point response to the official review of version 1.0.
@@ -57,7 +59,7 @@ Use a new output directory for each run. The inputs folder must contain the file
 
 To regenerate the targeted post-feedback checks, run `python revision/diagnostics.py ../original_inputs/JonesCW_Kuwait_SaudiArabia.sav ../revision_check`. This is a separate, bounded diagnostic run using the original SAV and archived aggregate tables; it is not included in the historical 95-table full-run count.
 
-For the current typeset manuscript and supplement, use `python build_preprint.py --reuse-figures --out ../preprint_render` in a working copy of the repository after installing Pandoc and the rendering dependencies in `requirements-render.txt` (in addition to `requirements.txt`). The confirmed author and ORCID are defaults; optional `--author`, `--orcid`, `--affiliation` and `--repository` arguments control metadata. The main PDF reserves a compact footnote footer and places numbered notes on their callout pages using a two-pass render. The historical publication builder is retained as `build_publication_legacy.py` for audit only and is deliberately disabled to avoid overwriting the current sources. The `--reuse-figures` option preserves the distributed PNGs; omit it to regenerate them (which may produce different bytes on other systems). Verify the untouched release before rebuilding.
+For the current typeset manuscript and supplement, use `python build_preprint.py --reuse-figures --out ../preprint_render` in a working copy of the repository after installing Pandoc and the rendering dependencies in `requirements-render.txt` (in addition to `requirements.txt`). The confirmed author and ORCID are defaults; optional `--author`, `--orcid`, `--affiliation` and `--repository` arguments control metadata. The main PDF reserves a compact footnote footer and places numbered notes on their callout pages using a two-pass render. The historical publication builder is retained as `build_publication_legacy.py` for audit only and is deliberately disabled to avoid overwriting the current sources. To create the integrated PDF from the distributed standalone PDFs, run `python build_integrated.py --out ../Jones_integrated_publication.pdf` (requires PyMuPDF, listed in `requirements-render.txt`). To combine newly rendered PDFs, pass `--article ../preprint_render/manuscript.pdf --supplement ../preprint_render/statistical_supplement.pdf`. The `--reuse-figures` option preserves the distributed PNGs; omit it to regenerate them (which may produce different bytes on other systems). Verify the untouched release before rebuilding.
 
 ## Architecture and analytical scope
 

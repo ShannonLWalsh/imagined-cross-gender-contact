@@ -8,6 +8,8 @@ Jones (2024) reports that male university students who imagined interacting with
 
 Keywords: imagined contact; cross-gender contact; civic and prosocial attitudes; survey responses; measurement validity; social desirability; reanalysis; reproducibility; moderation
 
+[Statistical supplement](https://github.com/ShannonLWalsh/imagined-cross-gender-contact/blob/main/Jones_final_statistical_supplement.pdf): follows the references in the integrated edition; also available separately in the public repository.
+
 ## 1. Introduction
 
 Whether contact with women changes men's civic orientations is a consequential question for research on gender integration, intergroup relations and political behavior. Jones (2024) makes a useful contribution by conducting two randomized simulated-contact experiments in settings where face-to-face research on gender mixing was difficult. The study also makes data, syntax and materials available. Its directional hypothesis is that men imagining interaction with women express more civic and prosocial orientations than men imagining interaction with men. A competing directional hypothesis predicts less favorable orientations. The experiments report favorable differences across several outcomes, with a more consistent pattern in Kuwait.
@@ -58,7 +60,7 @@ Let *i* index respondents, *s* the experimental setting, *d* the nonoverlapping 
 <div class="equation">D<sub>id</sub> = (1/m<sub>d</sub>) ∑<sub>j=1</sub><sup>m<sub>d</sub></sup> Y<sub>idj</sub></div>
 <div class="equation">C<sub>i</sub> = (1/q) ∑<sub>d=1</sub><sup>q</sup> D<sub>id</sub>; &nbsp; I<sub>i</sub> = [∑<sub>d=1</sub><sup>q</sup> m<sub>d</sub>D<sub>id</sub>] / [∑<sub>d=1</sub><sup>q</sup> m<sub>d</sub>]</div>
 
-C is the equal-domain score; I is the equal-item alternative. For the principal shared battery, q = 3 and the counts are (2, 2, 5). On the matched eleven-item sample, domain membership varies by conditional candidate inclusion; the Saudi-only battery adds tolerance as a fourth domain. Law-abidingness is never counted separately in these composites. Available-item published indices instead divide by the number of observed constituent items for each respondent.
+C is the equal-domain score; I is the equal-item alternative. For the principal shared battery, q = 3 and the counts are (2, 2, 5). Equal-domain weighting gives each domain one third of the score; equal-item weighting gives openness and egalitarianism two ninths each and rule-following five ninths. For example, domain means of 3, 5 and 6 give C = 14/3 = 4.67 and I = 46/9 = 5.11. The former avoids weighting domains by questionnaire length; the latter checks sensitivity to that choice without privileging either as a validated latent measure. On the matched eleven-item sample, domain membership varies by conditional candidate inclusion; the Saudi-only battery adds tolerance as a fourth domain. Law-abidingness is never counted separately in these composites. Available-item published indices instead divide by the number of observed constituent items for each respondent.
 
 For standardized-domain sensitivity, define μ<sub>gd</sub> and σ<sub>gd</sub> as the domain mean and sample SD (denominator n<sub>g</sub> − 1) across both treatment arms on the relevant fixed sample. Group g is either the pooled sample or the respondent's site:
 
@@ -72,7 +74,7 @@ The principal pooled raw-score summary uses these fixed eligible sample-size wei
 
 <div class="equation">V̂<sub>fixed</sub> = ∑<sub>s</sub> (n<sub>s</sub>/N)<sup>2</sup> (v<sub>s1</sub>/n<sub>s1</sub> + v<sub>s0</sub>/n<sub>s0</sub>)</div>
 
-The permutation statistic is the corresponding contrast divided by that standard error, recomputed after each within-site permutation of retained assignments with eligibility held fixed. This differs from the coefficient on T in an unweighted regression with site indicators. With p<sub>s</sub> = n<sub>s1</sub>/n<sub>s</sub>, its point estimate is:
+This variance approximation assumes independent site contrasts and independent respondents within arms; cross-site covariance terms are omitted. The permutation statistic is the corresponding contrast divided by that standard error, recomputed after each within-site permutation of retained assignments with eligibility held fixed. Synchronization preserves cross-outcome dependence, not unknown classroom-level assignment restrictions or within-classroom dependence. This differs from the coefficient on T in an unweighted regression with site indicators. With p<sub>s</sub> = n<sub>s1</sub>/n<sub>s</sub>, its point estimate is:
 
 <div class="equation">Δ̂<sub>FE</sub> = [∑<sub>s</sub> n<sub>s</sub>p<sub>s</sub>(1 − p<sub>s</sub>) Δ̂<sub>s</sub>] / [∑<sub>s</sub> n<sub>s</sub>p<sub>s</sub>(1 − p<sub>s</sub>)]</div>
 
