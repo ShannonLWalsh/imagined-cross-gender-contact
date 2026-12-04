@@ -2,9 +2,9 @@
 
 **Shannon L. Walsh** · [ORCID: 0009-0009-7755-0223](https://orcid.org/0009-0009-7755-0223)
 
-## What Changes After Imagined Cross-Gender Contact?
+## Imagined Contact with a Woman versus a Man: A Reanalysis of Men's Civic and Prosocial Survey Responses in Kuwait and Saudi Arabia
 
-Companion to the article. All additional analyses are retrospective; this supplement documents the methods and supporting results of the same-data reassessment. Tables below are selected for interpretation, not a substitute for the complete CSVs. Signs are female-character minus male-character, or female minus male interviewer in S7. The original experimental outcomes range from 1 to 7. Intervals are unadjusted unless expressly labeled. F and M denote the female-character and male-character conditions. Full references appear in the main article. Original data: [Jones (2023)](https://doi.org/10.7910/DVN/9RU8WI) and [Jones and Mitchell](https://doi.org/10.7910/DVN/8FBFZK). Repository-relative file paths identify the supporting materials accompanying the article.
+Companion to the article. All additional analyses are retrospective; this supplement documents the methods and supporting results of the same-data reassessment. Tables below are selected for interpretation, not a substitute for the complete CSVs. Signs are female-character minus male-character, or female minus male interviewer in S7. The original experimental outcomes range from 1 to 7. Intervals are unadjusted unless expressly labeled. F and M denote the female-character and male-character conditions. Full references appear in the main article. Original data: [Jones (2023)](https://doi.org/10.7910/DVN/9RU8WI) and [Jones and Mitchell](https://doi.org/10.7910/DVN/8FBFZK). The supporting materials are available in the [public GitHub repository](https://github.com/ShannonLWalsh/imagined-cross-gender-contact). Repository-relative file paths identify the supporting files; in the PDF, these link to the corresponding files on GitHub.
 
 ## S1. Original reproduction and outcome definitions
 
